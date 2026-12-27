@@ -3,3 +3,5 @@
 ^website$
 ^_pkgdown\.yml$
 ^\.pkgdown-output$
+^.*\.Rproj$
+^\.Rproj\.user$

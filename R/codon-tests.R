@@ -80,7 +80,7 @@
 #' @family codon count tests
 #' @export
 #' @examples
-#' set.seed(12)
+#' set.seed(123)
 #' aa <- geneticCode()
 #' sense <- names(aa)[aa != "*"]
 #' dna <- setNames(replicate(8, paste(sample(sense, 200, TRUE), collapse = "")),
@@ -244,7 +244,7 @@ codonHomogeneityTest <- function(x,code=NULL,method="auto",B=1999L,adjust="BH") 
 #' @family codon count tests
 #' @export
 #' @examples
-#' set.seed(12)
+#' set.seed(123)
 #' aa <- geneticCode()
 #' sense <- names(aa)[aa != "*"]
 #' dna <- setNames(replicate(8, paste(sample(sense, 200, TRUE), collapse = "")),
@@ -299,7 +299,7 @@ pr2Test <- function(x,code=NULL,fourfold=TRUE,adjust="BH") {
 #' @family codon count tests
 #' @export
 #' @examples
-#' set.seed(12)
+#' set.seed(123)
 #' aa <- geneticCode()
 #' sense <- names(aa)[aa != "*"]
 #' dna <- setNames(replicate(8, paste(sample(sense, 200, TRUE), collapse = "")),
